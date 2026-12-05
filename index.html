@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>JS Exam App</title>
+</head>
+
+<body>
+
+    <h1>JavaScript Exam</h1>
+
+    <div id="start">
+        Enter your name:
+        <input type="text" id="username">
+        <button onclick="startExam()">Start Exam</button>
+    </div>
+
+    <div id="exam" style="display:none;">
+        <h3 id="timer" style="color:red;"></h3>
+        <p id="question"></p>
+        <div id="answers"></div>
+
+        <br>
+
+        <button id="previous" onclick="previousQuestion()">Previous</button>
+        <button id="next" onclick="nextQuestion()">Next</button>
+        <button id="submit" onclick="finishExam()" style="display:none;">
+            Submit
+        </button>
+        <h3 id="result"></h3>
+
+    </div>
+
+    <script src="index.js"></script>
+
+</body>
+
+</html>
